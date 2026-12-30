@@ -6,3 +6,10 @@ Please provide the following when creating a PR:
 - [ ] Any issues this [resolves](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/using-keywords-in-issues-and-pull-requests).
 - [ ] Inclusion of your details in the `contributors` field of `package.json` - you've earned it! 👏
 - [ ] Confirmation you've read the steps for [preparing a pull request](https://github.com/Turfjs/turf/blob/master/docs/CONTRIBUTING.md#preparing-a-pull-request).
+
+### Feature Flags associated with this PR:
+
+<!-- Required. Name every Feature Flag involved in this change, feature, or bug fix. If none applies, explain why. -->
+
+- Feature Flag name(s):
+- If no Feature Flag applies, explain why:
